@@ -1,0 +1,10 @@
+requirements.txt
+streamlit
+pandas
+plotly
+pymysql
+requests
+beautifulsoup4
+selenium
+webdriver-manager
+undetected-chromedriver
