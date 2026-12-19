@@ -1,0 +1,10 @@
+streamlit
+pandas
+plotly
+pymysql
+python-dotenv
+requests
+beautifulsoup4
+selenium
+webdriver-manager
+undetected-chromedriver
