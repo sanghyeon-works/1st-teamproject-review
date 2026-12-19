@@ -25,6 +25,19 @@ MySQL과 Streamlit을 통해 브랜드·성별·연령대별 인사이트를 시
 
 ---
 
+> **🔍 개인 코드 리뷰·수정본**
+>
+> SKN33 1차 팀 프로젝트 [AutoStats 원본 저장소](https://github.com/yoonjihwan402/SKN33-1st-5Team)를
+> 프로젝트 종료 후 **개인적으로 코드 리뷰하고 수정한 저장소**입니다.
+> 팀 프로젝트에서 저는 ERD·MySQL 테이블 설계와 크롤링 데이터 적재를 맡았습니다.
+>
+> - 리뷰·수정 **49건** (SQL 실행 오류 5건, 데이터 정합성 버그 6건 포함)
+> - 모델명 별칭 사전으로 연령별 데이터 유실 **129건 → 30건**
+> - DB 설정 `.env` 분리, 크롤링 로그·수집 성공률 검증 추가 (팀 평가서 피드백 반영)
+> - 상세 기록: [CODE_REVIEW.md](CODE_REVIEW.md)
+>
+> 아래 내용은 원본 프로젝트 README를 기준으로, 수정본에 맞게 갱신한 것입니다.
+
 ## 🧭 목차
 
 | 구분 | 바로가기 |
@@ -129,11 +142,13 @@ Streamlit 개발
 ## 🗂 프로젝트 구조
 
 ```text
-SKN33-1st-5Team-main/
+1st-teamproject-review/
 ├── app.py
 ├── sidebar_utils.py
 ├── requirements.txt
 ├── README.md
+├── CODE_REVIEW.md
+├── .env.example
 │
 ├── crawl_data/
 │   ├── crawlers.py
